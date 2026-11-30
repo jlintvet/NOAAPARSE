@@ -1,34 +1,11 @@
 {
-    "timestamp": "2026-11-29 14:46:32",
+    "timestamp": "2026-11-29 20:44:10",
     "forecasts": [
         {
-            "raw_text": "Southeast winds around 10 knots. Seas around 2 feet. Wave detail: southeast 1 foot at 3 seconds and west 1 foot at 6 seconds. Isolated showers early, then scattered showers with isolated thunderstorms late.",
+            "raw_text": "Southeast winds around 10 knots, becoming southwest late. Seas around 2 feet. Wave detail: southeast 1 foot at 3 seconds and west 1 foot at 5 seconds. Isolated thunderstorms. Scattered showers this evening, then numerous showers.",
             "wind_direction": "SE",
             "wind_speed": "10 knots",
-            "wave_height": "2 feet",
-            "wave_detail_string": "southeast 1 foot at 3 seconds and west 1 foot at 6 seconds",
-            "swell_components": [
-                {
-                    "direction": "SE",
-                    "height": "1 foot",
-                    "period": "3 seconds"
-                },
-                {
-                    "direction": "W",
-                    "height": "1 foot",
-                    "period": "6 seconds"
-                }
-            ],
-            "primary_swell_direction": "SE",
-            "primary_wave_height": "1 foot",
-            "primary_wave_period": "3 seconds",
-            "period": "This Afternoon 11/29"
-        },
-        {
-            "raw_text": "Southeast winds 5 to 10 knots, becoming south after midnight. Seas around 2 feet. Wave detail: southeast 1 foot at 3 seconds and west 1 foot at 5 seconds. Isolated thunderstorms. Scattered showers in the evening, then numerous showers after midnight.",
-            "wind_direction": "SE",
-            "wind_speed": "5 to 10 knots",
-            "wind_commentary": "becoming south after midnight",
+            "wind_commentary": "becoming southwest late",
             "wave_height": "2 feet",
             "wave_detail_string": "southeast 1 foot at 3 seconds and west 1 foot at 5 seconds",
             "swell_components": [
@@ -46,7 +23,7 @@
             "primary_swell_direction": "SE",
             "primary_wave_height": "1 foot",
             "primary_wave_period": "3 seconds",
-            "period": "Tonight 11/29"
+            "period": "Rest Of Tonight 11/29"
         },
         {
             "raw_text": "Southwest winds 5 to 10 knots, becoming north in the afternoon. Seas 1 foot or less. Wave detail: south 1 foot at 4 seconds and west 1 foot at 5 seconds. Numerous showers, mainly in the morning.",
@@ -138,10 +115,26 @@
             "period": "Tuesday Night 12/1"
         },
         {
-            "raw_text": "Northeast winds 5 to 10 knots. Seas around 2 feet.",
+            "raw_text": "Northeast winds 5 to 10 knots. Seas around 2 feet. Wave detail: northwest 2 feet at 6 seconds and northeast 1 foot at 3 seconds.",
             "wind_direction": "NE",
             "wind_speed": "5 to 10 knots",
             "wave_height": "2 feet",
+            "wave_detail_string": "northwest 2 feet at 6 seconds and northeast 1 foot at 3 seconds",
+            "swell_components": [
+                {
+                    "direction": "NW",
+                    "height": "2 feet",
+                    "period": "6 seconds"
+                },
+                {
+                    "direction": "NE",
+                    "height": "1 foot",
+                    "period": "3 seconds"
+                }
+            ],
+            "primary_swell_direction": "NW",
+            "primary_wave_height": "2 feet",
+            "primary_wave_period": "6 seconds",
             "period": "Wednesday 12/2"
         },
         {
@@ -153,12 +146,27 @@
             "period": "Wednesday Night 12/2"
         },
         {
-            "raw_text": "East winds 10 to 15 knots, diminishing to 5 to 10 knots in the afternoon. Seas around 2 feet.winds and seas higher in and near thunderstorms.",
+            "raw_text": "East winds 10 to 15 knots, diminishing to 5 to 10 knots in the afternoon. Seas around 2 feet.",
             "wind_direction": "E",
             "wind_speed": "10 to 15 knots",
             "wind_commentary": "diminishing to 5 to 10 knots in the afternoon",
             "wave_height": "2 feet",
             "period": "Thursday 12/3"
+        },
+        {
+            "raw_text": "East winds 5 to 10 knots, increasing to 10 to 15 knots after midnight. Seas around 2 feet.",
+            "wind_direction": "E",
+            "wind_speed": "5 to 10 knots",
+            "wind_commentary": "increasing to 10 to 15 knots after midnight",
+            "wave_height": "2 feet",
+            "period": "Thursday Night 12/3"
+        },
+        {
+            "raw_text": "Southeast winds 10 to 15 knots. Seas around 2 feet.winds and seas higher in and near thunderstorms.",
+            "wind_direction": "SE",
+            "wind_speed": "10 to 15 knots",
+            "wave_height": "2 feet",
+            "period": "Friday 12/4"
         }
     ]
 }
