@@ -1,28 +1,11 @@
 {
-    "timestamp": "2026-12-04 03:48:09",
+    "timestamp": "2026-12-04 12:35:43",
     "forecasts": [
         {
-            "raw_text": "E winds 5 kt. Seas 2 to 3 ft. Wave detail: E 3 ft at 7 seconds.",
-            "wind_direction": "E",
-            "wind_speed": "5 kt",
-            "wave_height": "2 to 3 ft",
-            "wave_detail_string": "E 3 ft at 7 seconds",
-            "swell_components": [
-                {
-                    "direction": "E",
-                    "height": "3 ft",
-                    "period": "7 seconds"
-                }
-            ],
-            "primary_swell_direction": "E",
-            "primary_wave_height": "3 ft",
-            "primary_wave_period": "7 seconds",
-            "period": "Rest Of Tonight 12/4"
-        },
-        {
-            "raw_text": "SE winds 5 to 10 kt. Seas 2 to 3 ft. Wave detail: E 3 ft at 7 seconds. A slight chance of showers in the morning, then a chance of showers with a slight chance of tstms in the afternoon.",
+            "raw_text": "SE winds 5 to 10 kt, becoming S late. Seas 2 to 3 ft. Wave detail: E 3 ft at 7 seconds. A slight chance of showers this morning, then a chance of showers with a slight chance of tstms this afternoon.",
             "wind_direction": "SE",
             "wind_speed": "5 to 10 kt",
+            "wind_commentary": "becoming S late",
             "wave_height": "2 to 3 ft",
             "wave_detail_string": "E 3 ft at 7 seconds",
             "swell_components": [
@@ -35,7 +18,7 @@
             "primary_swell_direction": "E",
             "primary_wave_height": "3 ft",
             "primary_wave_period": "7 seconds",
-            "period": "Fri 12/4"
+            "period": "Today 12/4"
         },
         {
             "raw_text": "S winds 5 to 10 kt. Seas 3 ft. Wave detail: SE 3 ft at 7 seconds. A chance of showers. A slight chance of tstms in the evening, then a chance of tstms after midnight.",
@@ -53,7 +36,7 @@
             "primary_swell_direction": "SE",
             "primary_wave_height": "3 ft",
             "primary_wave_period": "7 seconds",
-            "period": "Fri Night 12/4"
+            "period": "Tonight 12/4"
         },
         {
             "raw_text": "W winds 5 to 10 kt. Seas 3 ft. Wave detail: SE 3 ft at 7 seconds. A chance of showers and tstms in the morning.",
@@ -111,11 +94,37 @@
             "period": "Sun 12/6"
         },
         {
-            "raw_text": "S winds 15 to 20 kt with gusts to 30 kt. Seas 3 to 4 ft, building to 4 to 5 ft after midnight.",
+            "raw_text": "S winds 15 to 20 kt with gusts to 30 kt. Seas 3 to 4 ft, building to 4 to 5 ft after midnight. Wave detail: S 3 ft at 4 seconds and SE 3 ft at 8 seconds, becoming SE 5 ft at 8 seconds and S 4 ft at 5 seconds.",
             "wind_direction": "S",
             "wind_speed": "15 to 20 kt",
             "wave_height": "3 to 4 ft",
             "wave_commentary": "building to 4 to 5 ft",
+            "wave_detail_string": "S 3 ft at 4 seconds and SE 3 ft at 8 seconds, becoming SE 5 ft at 8 seconds and S 4 ft at 5 seconds",
+            "swell_components": [
+                {
+                    "direction": "S",
+                    "height": "3 ft",
+                    "period": "4 seconds"
+                },
+                {
+                    "direction": "SE",
+                    "height": "3 ft",
+                    "period": "8 seconds"
+                },
+                {
+                    "direction": "SE",
+                    "height": "5 ft",
+                    "period": "8 seconds"
+                },
+                {
+                    "direction": "S",
+                    "height": "4 ft",
+                    "period": "5 seconds"
+                }
+            ],
+            "primary_swell_direction": "S",
+            "primary_wave_height": "3 ft",
+            "primary_wave_period": "4 seconds",
             "period": "Sun Night 12/6"
         },
         {
