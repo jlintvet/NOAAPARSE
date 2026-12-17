@@ -1,25 +1,25 @@
 {
-    "timestamp": "2026-12-16 18:40:36",
+    "timestamp": "2026-12-16 23:05:23",
     "forecasts": [
         {
-            "raw_text": "W winds 30 to 35 kt with gusts up to 45 kt, becoming 25 to 35 kt after midnight, then diminishing to 20 to 25 kt with  gusts up to 30 kt late. Seas 9 to 13 ft, occasionally to 17 ft,  subsiding to 7 to 10 ft, occasionally to 13 ft after midnight.  wave detail: S 11 ft at 11 seconds and W 10 ft at 8 seconds,  becoming W 9 ft at 8 seconds and S 6 ft at 11 seconds. Chance of  rain early this evening.",
+            "raw_text": "W winds 30 to 35 kt with gusts up to 45 kt, becoming 25 to 35 kt late this evening and early morning, then diminishing to 20 to 25 kt with gusts up to 30 kt late. Seas 9 to 13 ft, occasionally to 17 ft, subsiding to 7 to 10 ft, occasionally to 13 ft after midnight. Wave detail: W 10 ft at 8 seconds and S 10 ft at 11 seconds, becoming W 9 ft at 8 seconds and S 6 ft at 11 seconds.",
             "wind_direction": "W",
             "wind_speed": "30 to 35 kt",
-            "wind_commentary": "becoming 25 to 35 kt after midnight",
+            "wind_commentary": "becoming 25 to 35 kt late this evening and early morning",
             "wind_gusts": "45 kt",
             "wave_height": "9 to 13 ft",
             "wave_commentary": "subsiding to 7 to 10 ft, occasionally to 13 ft",
-            "wave_detail_string": "S 11 ft at 11 seconds and W 10 ft at 8 seconds,  becoming W 9 ft at 8 seconds and S 6 ft at 11 seconds",
+            "wave_detail_string": "W 10 ft at 8 seconds and S 10 ft at 11 seconds, becoming W 9 ft at 8 seconds and S 6 ft at 11 seconds",
             "swell_components": [
-                {
-                    "direction": "S",
-                    "height": "11 ft",
-                    "period": "11 seconds"
-                },
                 {
                     "direction": "W",
                     "height": "10 ft",
                     "period": "8 seconds"
+                },
+                {
+                    "direction": "S",
+                    "height": "10 ft",
+                    "period": "11 seconds"
                 },
                 {
                     "direction": "W",
@@ -32,9 +32,9 @@
                     "period": "11 seconds"
                 }
             ],
-            "primary_swell_direction": "S",
-            "primary_wave_height": "11 ft",
-            "primary_wave_period": "11 seconds",
+            "primary_swell_direction": "W",
+            "primary_wave_height": "10 ft",
+            "primary_wave_period": "8 seconds",
             "period": "Tonight 12/16"
         },
         {
