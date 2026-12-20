@@ -1,92 +1,57 @@
 {
-    "timestamp": "2026-12-19 20:35:21",
+    "timestamp": "2026-12-20 02:26:31",
     "forecasts": [
         {
-            "raw_text": "North winds 10 to 15 knots. Seas 3 to 5 feet, occasionally to 6 feet. Wave detail: north 3 feet at 4 seconds and east 3 feet at 15 seconds. Intracoastal waters a moderate chop.",
-            "wind_direction": "N",
-            "wind_speed": "10 to 15 knots",
-            "wave_height": "3 to 5 feet",
-            "wave_detail_string": "north 3 feet at 4 seconds and east 3 feet at 15 seconds",
-            "swell_components": [
-                {
-                    "direction": "N",
-                    "height": "3 feet",
-                    "period": "4 seconds"
-                },
-                {
-                    "direction": "E",
-                    "height": "3 feet",
-                    "period": "15 seconds"
-                }
-            ],
-            "primary_swell_direction": "N",
-            "primary_wave_height": "3 feet",
-            "primary_wave_period": "4 seconds",
-            "period": "Rest Of Tonight 12/19"
-        },
-        {
-            "raw_text": "North winds 5 to 10 knots. Seas 3 to 4 feet, occasionally to 5 feet. Wave detail: northeast 3 feet at 5 seconds and east 3 feet at 13 seconds. Intracoastal waters light chop.",
+            "raw_text": "North winds 5 to 10 knots. Seas 3 to 4 feet, occasionally to 5 feet. Wave detail: northeast 4 feet at 10 seconds and northeast 2 feet at 5 seconds. Intracoastal waters light chop.",
             "wind_direction": "N",
             "wind_speed": "5 to 10 knots",
             "wave_height": "3 to 4 feet",
-            "wave_detail_string": "northeast 3 feet at 5 seconds and east 3 feet at 13 seconds",
+            "wave_detail_string": "northeast 4 feet at 10 seconds and northeast 2 feet at 5 seconds",
             "swell_components": [
                 {
                     "direction": "NE",
-                    "height": "3 feet",
+                    "height": "4 feet",
+                    "period": "10 seconds"
+                },
+                {
+                    "direction": "NE",
+                    "height": "2 feet",
                     "period": "5 seconds"
-                },
-                {
-                    "direction": "E",
-                    "height": "3 feet",
-                    "period": "13 seconds"
                 }
             ],
             "primary_swell_direction": "NE",
-            "primary_wave_height": "3 feet",
-            "primary_wave_period": "5 seconds",
-            "period": "Sunday 12/20"
+            "primary_wave_height": "4 feet",
+            "primary_wave_period": "10 seconds",
+            "period": "Today 12/20"
         },
         {
-            "raw_text": "West winds around 5 knots, becoming northwest after midnight. Seas 2 to 3 feet. Wave detail: northeast 2 feet at 6 seconds and east 2 feet at 12 seconds. Intracoastal waters smooth.",
-            "wind_direction": "W",
-            "wind_speed": "5 knots",
-            "wind_commentary": "becoming northwest after midnight",
-            "wave_height": "2 to 3 feet",
-            "wave_detail_string": "northeast 2 feet at 6 seconds and east 2 feet at 12 seconds",
-            "swell_components": [
-                {
-                    "direction": "NE",
-                    "height": "2 feet",
-                    "period": "6 seconds"
-                },
-                {
-                    "direction": "E",
-                    "height": "2 feet",
-                    "period": "12 seconds"
-                }
-            ],
-            "primary_swell_direction": "NE",
-            "primary_wave_height": "2 feet",
-            "primary_wave_period": "6 seconds",
-            "period": "Sunday Night 12/20"
-        },
-        {
-            "raw_text": "North winds around 5 knots. Seas 2 to 3 feet. Wave detail: east 3 feet at 11 seconds and northeast 2 feet at 6 seconds. Intracoastal waters smooth.",
-            "wind_direction": "N",
-            "wind_speed": "5 knots",
-            "wave_height": "2 to 3 feet",
-            "wave_detail_string": "east 3 feet at 11 seconds and northeast 2 feet at 6 seconds",
+            "raw_text": "Light and variable winds, becoming northwest around 5 knots after midnight. Seas 2 to 4 feet, occasionally to 5 feet. Wave detail: east 3 feet at 11 seconds. Intracoastal waters smooth.",
+            "wind_commentary": "becoming northwest around 5 knots after midnight",
+            "wave_height": "2 to 4 feet",
+            "wave_detail_string": "east 3 feet at 11 seconds",
             "swell_components": [
                 {
                     "direction": "E",
                     "height": "3 feet",
                     "period": "11 seconds"
-                },
+                }
+            ],
+            "primary_swell_direction": "E",
+            "primary_wave_height": "3 feet",
+            "primary_wave_period": "11 seconds",
+            "period": "Tonight 12/20"
+        },
+        {
+            "raw_text": "North winds around 5 knots. Seas 2 to 3 feet. Wave detail: east 3 feet at 11 seconds. Intracoastal waters smooth.",
+            "wind_direction": "N",
+            "wind_speed": "5 knots",
+            "wave_height": "2 to 3 feet",
+            "wave_detail_string": "east 3 feet at 11 seconds",
+            "swell_components": [
                 {
-                    "direction": "NE",
-                    "height": "2 feet",
-                    "period": "6 seconds"
+                    "direction": "E",
+                    "height": "3 feet",
+                    "period": "11 seconds"
                 }
             ],
             "primary_swell_direction": "E",
@@ -95,35 +60,36 @@
             "period": "Monday 12/21"
         },
         {
-            "raw_text": "Northeast winds around 5 knots, increasing to 5 to 10 knots after midnight. Seas 2 to 3 feet. Wave detail: east 2 feet at 11 seconds. Intracoastal waters light chop.",
+            "raw_text": "Northeast winds around 5 knots, increasing to 5 to 10 knots after midnight. Seas 2 to 3 feet. Wave detail: east 3 feet at 11 seconds. Intracoastal waters light chop.",
             "wind_direction": "NE",
             "wind_speed": "5 knots",
             "wind_commentary": "increasing to 5 to 10 knots after midnight",
             "wave_height": "2 to 3 feet",
-            "wave_detail_string": "east 2 feet at 11 seconds",
+            "wave_detail_string": "east 3 feet at 11 seconds",
             "swell_components": [
                 {
                     "direction": "E",
-                    "height": "2 feet",
+                    "height": "3 feet",
                     "period": "11 seconds"
                 }
             ],
             "primary_swell_direction": "E",
-            "primary_wave_height": "2 feet",
+            "primary_wave_height": "3 feet",
             "primary_wave_period": "11 seconds",
             "period": "Monday Night 12/21"
         },
         {
-            "raw_text": "East winds 5 to 10 knots. Seas 2 to 3 feet. Wave detail: east 2 feet at 3 seconds and east 2 feet at 10 seconds. Intracoastal waters light chop. A slight chance of showers.",
+            "raw_text": "East winds 5 to 10 knots, becoming southeast 10 to 15 knots in the afternoon. Seas 2 to 3 feet. Wave detail: east 2 feet at 4 seconds and east 2 feet at 10 seconds. Intracoastal waters a moderate chop. A chance of showers, mainly in the morning.",
             "wind_direction": "E",
             "wind_speed": "5 to 10 knots",
+            "wind_commentary": "becoming southeast 10 to 15 knots in the afternoon",
             "wave_height": "2 to 3 feet",
-            "wave_detail_string": "east 2 feet at 3 seconds and east 2 feet at 10 seconds",
+            "wave_detail_string": "east 2 feet at 4 seconds and east 2 feet at 10 seconds",
             "swell_components": [
                 {
                     "direction": "E",
                     "height": "2 feet",
-                    "period": "3 seconds"
+                    "period": "4 seconds"
                 },
                 {
                     "direction": "E",
@@ -133,23 +99,52 @@
             ],
             "primary_swell_direction": "E",
             "primary_wave_height": "2 feet",
-            "primary_wave_period": "3 seconds",
+            "primary_wave_period": "4 seconds",
             "period": "Tuesday 12/22"
         },
         {
-            "raw_text": "Southeast winds 10 to 15 knots. Seas 2 to 4 feet, occasionally to 5 feet, building to 4 to 6 feet, occasionally to 8 feet after midnight. Intracoastal waters a moderate chop. A chance of showers in the evening, then showers likely with a slight chance of thunderstorms after midnight.",
+            "raw_text": "Southeast winds 10 to 15 knots. Seas 3 to 4 feet, occasionally to 5 feet, building to 4 to 6 feet, occasionally to 8 feet after midnight. Wave detail: southeast 4 feet at 6 seconds and east 2 feet at 11 seconds, becoming southeast 5 feet at 7 seconds. Intracoastal waters a moderate chop. A chance of showers in the evening, then showers likely with a slight chance of thunderstorms after midnight.",
             "wind_direction": "SE",
             "wind_speed": "10 to 15 knots",
-            "wave_height": "2 to 4 feet",
+            "wave_height": "3 to 4 feet",
             "wave_commentary": "building to 4 to 6 feet, occasionally to 8 feet",
+            "wave_detail_string": "southeast 4 feet at 6 seconds and east 2 feet at 11 seconds, becoming southeast 5 feet at 7 seconds",
+            "swell_components": [
+                {
+                    "direction": "SE",
+                    "height": "4 feet",
+                    "period": "6 seconds"
+                },
+                {
+                    "direction": "E",
+                    "height": "2 feet",
+                    "period": "11 seconds"
+                },
+                {
+                    "direction": "SE",
+                    "height": "5 feet",
+                    "period": "7 seconds"
+                }
+            ],
+            "primary_swell_direction": "SE",
+            "primary_wave_height": "4 feet",
+            "primary_wave_period": "6 seconds",
             "period": "Tuesday Night 12/22"
         },
         {
-            "raw_text": "West winds 20 to 25 knots. Seas 5 to 7 feet, occasionally to 9 feet. Intracoastal waters rough. Showers with a chance of thunderstorms.winds and waves higher in and near thunderstorms.",
-            "wind_direction": "W",
-            "wind_speed": "20 to 25 knots",
-            "wave_height": "5 to 7 feet",
-            "period": "Wednesday Through Thursday 12/23"
+            "raw_text": "South winds 15 to 20 knots. Seas 4 to 6 feet, occasionally to 8 feet. Intracoastal waters choppy. Showers. A slight chance of thunderstorms in the afternoon. A chance of thunderstorms through the night.",
+            "wind_direction": "S",
+            "wind_speed": "15 to 20 knots",
+            "wave_height": "4 to 6 feet",
+            "period": "Wednesday 12/23"
+        },
+        {
+            "raw_text": "Southwest winds 15 to 20 knots, becoming northwest 20 to 25 knots. Seas 4 to 6 feet, occasionally to 8 feet. Intracoastal waters rough. Showers likely in the morning. A slight chance of thunderstorms through the day. A chance of showers in the afternoon, then a slight chance of showers in the evening.winds and waves higher in and near thunderstorms.",
+            "wind_direction": "SW",
+            "wind_speed": "15 to 20 knots",
+            "wind_commentary": "becoming northwest 20 to 25 knots",
+            "wave_height": "4 to 6 feet",
+            "period": "Thursday 12/24"
         }
     ]
 }
