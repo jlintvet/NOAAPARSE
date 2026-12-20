@@ -1,13 +1,6 @@
 {
-    "timestamp": "2026-12-20 13:09:33",
+    "timestamp": "2026-12-20 17:02:01",
     "forecasts": [
-        {
-            "raw_text": "NE winds 5 to 10 kt. Seas 2 to 3 ft. Wave  detail: NE 2 ft at 5 seconds and E 2 ft at 13 seconds.",
-            "wind_direction": "NE",
-            "wind_speed": "5 to 10 kt",
-            "wave_height": "2 to 3 ft",
-            "period": "This Afternoon 12/20"
-        },
         {
             "raw_text": "Variable winds 5 kt. Seas 2 to 3 ft. Wave detail: NE 2 ft at 5 seconds and E 2 ft at 13 seconds.",
             "wind_direction": "E",
@@ -132,14 +125,30 @@
             "period": "Tue Night 12/22"
         },
         {
-            "raw_text": "S winds 15 to 20 kt. Seas 4 to 6 ft. Showers with a chance of tstms.",
+            "raw_text": "S winds 15 to 20 kt with gusts to 25 kt. Seas 4 to 6 ft. Wave detail: SE 6 ft at 8 seconds and E 1 foot at 10 seconds. Showers. A slight chance of tstms in the morning, then a chance of tstms in the afternoon.",
             "wind_direction": "S",
             "wind_speed": "15 to 20 kt",
             "wave_height": "4 to 6 ft",
+            "wave_detail_string": "SE 6 ft at 8 seconds and E 1 foot at 10 seconds",
+            "swell_components": [
+                {
+                    "direction": "SE",
+                    "height": "6 ft",
+                    "period": "8 seconds"
+                },
+                {
+                    "direction": "E",
+                    "height": "1 foot",
+                    "period": "10 seconds"
+                }
+            ],
+            "primary_swell_direction": "SE",
+            "primary_wave_height": "6 ft",
+            "primary_wave_period": "8 seconds",
             "period": "Wed 12/23"
         },
         {
-            "raw_text": "S winds 20 to 25 kt. Seas 5 to 7 ft. Showers with a chance of tstms.",
+            "raw_text": "S winds 20 to 25 kt with gusts to 30 kt. Seas 5 to 7 ft. A chance of tstms. Showers.",
             "wind_direction": "S",
             "wind_speed": "20 to 25 kt",
             "wave_height": "5 to 7 ft",
@@ -153,11 +162,25 @@
             "period": "Thu 12/24"
         },
         {
-            "raw_text": "NW winds 20 to 25 kt. Seas 4 to 5 ft. A chance of showers.winds and seas higher in and near tstms.",
+            "raw_text": "NW winds 20 to 25 kt. Seas 4 to 5 ft. A chance of showers.",
             "wind_direction": "NW",
             "wind_speed": "20 to 25 kt",
             "wave_height": "4 to 5 ft",
             "period": "Thu Night 12/24"
+        },
+        {
+            "raw_text": "NW winds 20 to 25 kt. Seas 3 to 4 ft.",
+            "wind_direction": "NW",
+            "wind_speed": "20 to 25 kt",
+            "wave_height": "3 to 4 ft",
+            "period": "Fri 12/25"
+        },
+        {
+            "raw_text": "NW winds 10 to 15 kt. Seas 2 to 3 ft.winds and seas higher in and near tstms.",
+            "wind_direction": "NW",
+            "wind_speed": "10 to 15 kt",
+            "wave_height": "2 to 3 ft",
+            "period": "Fri Night 12/25"
         }
     ]
 }
