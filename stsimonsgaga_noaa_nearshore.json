@@ -1,34 +1,11 @@
 {
-    "timestamp": "2026-12-20 17:02:02",
+    "timestamp": "2026-12-20 20:44:50",
     "forecasts": [
         {
-            "raw_text": "Northeast winds 5 to 10 knots. Seas 3 to 5 feet, occasionally to 6 feet. Wave detail: northeast 3 feet at 6 seconds and east 3 feet at 12 seconds. Intracoastal waters light chop.",
-            "wind_direction": "NE",
-            "wind_speed": "5 to 10 knots",
-            "wave_height": "3 to 5 feet",
-            "wave_detail_string": "northeast 3 feet at 6 seconds and east 3 feet at 12 seconds",
-            "swell_components": [
-                {
-                    "direction": "NE",
-                    "height": "3 feet",
-                    "period": "6 seconds"
-                },
-                {
-                    "direction": "E",
-                    "height": "3 feet",
-                    "period": "12 seconds"
-                }
-            ],
-            "primary_swell_direction": "NE",
-            "primary_wave_height": "3 feet",
-            "primary_wave_period": "6 seconds",
-            "period": "Rest Of Today 12/20"
-        },
-        {
-            "raw_text": "Northeast winds around 5 knots, becoming north after midnight. Seas 3 to 4 feet, occasionally to 5 feet. Wave detail: northeast 3 feet at 7 seconds and east 3 feet at 12 seconds. Intracoastal waters light chop.",
+            "raw_text": "Northeast winds around 5 knots, becoming north. Seas 3 to 4 feet, occasionally to 5 feet. Wave detail: northeast 3 feet at 7 seconds and east 3 feet at 12 seconds. Intracoastal waters light chop.",
             "wind_direction": "NE",
             "wind_speed": "5 knots",
-            "wind_commentary": "becoming north after midnight",
+            "wind_commentary": "becoming north",
             "wave_height": "3 to 4 feet",
             "wave_detail_string": "northeast 3 feet at 7 seconds and east 3 feet at 12 seconds",
             "swell_components": [
@@ -46,7 +23,7 @@
             "primary_swell_direction": "NE",
             "primary_wave_height": "3 feet",
             "primary_wave_period": "7 seconds",
-            "period": "Tonight 12/20"
+            "period": "Rest Of Tonight 12/20"
         },
         {
             "raw_text": "North winds 5 to 10 knots. Seas 3 to 4 feet, occasionally to 5 feet. Wave detail: east 4 feet at 11 seconds and northeast 2 feet at 7 seconds. Intracoastal waters light chop.",
@@ -138,19 +115,38 @@
             "period": "Tuesday Night 12/22"
         },
         {
-            "raw_text": "South winds 20 to 25 knots. Seas 5 to 8 feet, occasionally to 10 feet. Intracoastal waters rough. Showers likely with a slight chance of thunderstorms in the morning, then showers with a chance of thunderstorms.",
+            "raw_text": "South winds 20 to 25 knots. Seas 5 to 8 feet, occasionally to 10 feet. Wave detail: southeast 8 feet at 8 seconds. Intracoastal waters rough. Showers with a chance of thunderstorms.",
             "wind_direction": "S",
             "wind_speed": "20 to 25 knots",
             "wave_height": "5 to 8 feet",
-            "period": "Wednesday 12/23"
+            "wave_detail_string": "southeast 8 feet at 8 seconds",
+            "swell_components": [
+                {
+                    "direction": "SE",
+                    "height": "8 feet",
+                    "period": "8 seconds"
+                }
+            ],
+            "primary_swell_direction": "SE",
+            "primary_wave_height": "8 feet",
+            "primary_wave_period": "8 seconds",
+            "period": "Wednesday And Wednesday Night 12/23"
         },
         {
-            "raw_text": "West winds 20 to 25 knots, becoming northwest 25 to 30 knots. Seas 5 to 8 feet, occasionally to 10 feet. Intracoastal waters very rough. A slight chance of thunderstorms through the day. Showers, then a chance of showers after midnight.winds and waves higher in and near thunderstorms.",
+            "raw_text": "West winds 20 to 25 knots, becoming northwest 25 to 30 knots. Seas 5 to 8 feet, occasionally to 10 feet. Intracoastal waters very rough. A slight chance of thunderstorms through the day. Showers, then a chance of showers after midnight.",
             "wind_direction": "W",
             "wind_speed": "20 to 25 knots",
             "wind_commentary": "becoming northwest 25 to 30 knots",
             "wave_height": "5 to 8 feet",
             "period": "Thursday 12/24"
+        },
+        {
+            "raw_text": "Northwest winds 25 to 30 knots, becoming north 15 to 20 knots. Seas 5 to 7 feet, occasionally to 9 feet. Intracoastal waters very rough.winds and waves higher in and near thunderstorms.",
+            "wind_direction": "NW",
+            "wind_speed": "25 to 30 knots",
+            "wind_commentary": "becoming north 15 to 20 knots",
+            "wave_height": "5 to 7 feet",
+            "period": "Friday 12/25"
         }
     ]
 }
