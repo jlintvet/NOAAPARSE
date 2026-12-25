@@ -1,30 +1,11 @@
 {
-    "timestamp": "2026-12-24 16:49:23",
+    "timestamp": "2026-12-24 21:01:24",
     "forecasts": [
         {
-            "raw_text": "S winds 25 to 30 kt with gusts up to 35 kt. Seas 14 to 17 ft, occasionally to 25 ft. Wave detail: SE 15 ft at 11 seconds. Showers with a chance of tstms.",
+            "raw_text": "S winds 25 to 30 kt with gusts up to 35 kt, becoming W 15 to 20 kt with gusts up to 25 kt late this evening and early morning, then becoming NW 20 to 25 kt with gusts up to 30 kt late. Seas 14 to 16 ft, occasionally to 23 ft. Wave detail: SE 14 ft at 11 seconds. A chance of tstms early this evening, then a slight chance of tstms late this evening. Showers.",
             "wind_direction": "S",
             "wind_speed": "25 to 30 kt",
-            "wind_gusts": "35 kt",
-            "wave_height": "14 to 17 ft",
-            "wave_detail_string": "SE 15 ft at 11 seconds",
-            "swell_components": [
-                {
-                    "direction": "SE",
-                    "height": "15 ft",
-                    "period": "11 seconds"
-                }
-            ],
-            "primary_swell_direction": "SE",
-            "primary_wave_height": "15 ft",
-            "primary_wave_period": "11 seconds",
-            "period": "Through 7 Pm 12/24"
-        },
-        {
-            "raw_text": "S winds 25 to 30 kt with gusts up to 35 kt, becoming W 15 to 20 kt with gusts up to 25 kt in the late evening and early morning, then becoming NW 20 to 25 kt with gusts up to 30 kt late. Seas 14 to 16 ft, occasionally to 23 ft. Wave detail: SE 14 ft at 11 seconds. A chance of tstms early in the evening. Showers.",
-            "wind_direction": "S",
-            "wind_speed": "25 to 30 kt",
-            "wind_commentary": "becoming W 15 to 20 kt with gusts up to 25 kt in the late evening and early morning",
+            "wind_commentary": "becoming W 15 to 20 kt with gusts up to 25 kt late this evening and early morning",
             "wind_gusts": "35 kt",
             "wave_height": "14 to 16 ft",
             "wave_detail_string": "SE 14 ft at 11 seconds",
@@ -41,7 +22,7 @@
             "period": "Tonight 12/24"
         },
         {
-            "raw_text": "W winds 20 to 25 kt with gusts up to 30 kt. Seas 10 to 12 ft, occasionally to 17 ft. Wave detail: SE 12 ft at 11 seconds and W 7 ft at 6 seconds. Showers in the morning.",
+            "raw_text": "W winds 20 to 25 kt with gusts up to 30 kt. Seas 10 to 12 ft, occasionally to 17 ft. Wave detail: SE 12 ft at 11 seconds and W 7 ft at 6 seconds. Showers early in the morning.",
             "wind_direction": "W",
             "wind_speed": "20 to 25 kt",
             "wind_gusts": "30 kt",
@@ -149,18 +130,33 @@
             "period": "Sat Night 12/26"
         },
         {
-            "raw_text": "SW winds 10 to 15 kt. Seas 4 to 5 ft, occasionally to 7 ft. A chance of showers in the afternoon.",
+            "raw_text": "SW winds 10 to 15 kt. Seas 4 to 5 ft, occasionally to 7 ft. Wave detail: SE 4 ft at 10 seconds and SW 2 ft at 4 seconds. A chance of showers in the afternoon.",
             "wind_direction": "SW",
             "wind_speed": "10 to 15 kt",
             "wave_height": "4 to 5 ft",
+            "wave_detail_string": "SE 4 ft at 10 seconds and SW 2 ft at 4 seconds",
+            "swell_components": [
+                {
+                    "direction": "SE",
+                    "height": "4 ft",
+                    "period": "10 seconds"
+                },
+                {
+                    "direction": "SW",
+                    "height": "2 ft",
+                    "period": "4 seconds"
+                }
+            ],
+            "primary_swell_direction": "SE",
+            "primary_wave_height": "4 ft",
+            "primary_wave_period": "10 seconds",
             "period": "Sun 12/27"
         },
         {
-            "raw_text": "N winds 20 to 25 kt, becoming NW 25 to 30 kt with gusts up to 35 kt after midnight. Seas 6 to 8 ft, occasionally to 12 ft, building to 9 to 11 ft, occasionally to 16 ft after midnight. Showers.",
+            "raw_text": "N winds 20 to 25 kt, becoming NW 30 to 35 kt after midnight. Seas 6 to 8 ft, occasionally to 12 ft, building to 9 to 11 ft, occasionally to 16 ft after midnight. Showers.",
             "wind_direction": "N",
             "wind_speed": "20 to 25 kt",
-            "wind_commentary": "becoming NW 25 to 30 kt with gusts up to 35 kt after midnight",
-            "wind_gusts": "35 kt",
+            "wind_commentary": "becoming NW 30 to 35 kt after midnight",
             "wave_height": "6 to 8 ft",
             "wave_commentary": "building to 9 to 11 ft, occasionally to 16 ft",
             "period": "Sun Night 12/27"
@@ -174,7 +170,7 @@
             "period": "Mon 12/28"
         },
         {
-            "raw_text": "NW winds 20 to 25 kt with gusts up to 30 kt, diminishing to 10 to 15 kt with gusts up to 20 kt after midnight. Seas 10 to 12 ft, occasionally to 17 ft, subsiding to 7 to 9 ft, occasionally to 13 ft after midnight.winds and seas higher in and near tstms.",
+            "raw_text": "NW winds 20 to 25 kt with gusts up to 30 kt, diminishing to 10 to 15 kt with gusts up to 20 kt after midnight. Seas 10 to 12 ft, occasionally to 17 ft, subsiding to 7 to 9 ft, occasionally to 13 ft after midnight.",
             "wind_direction": "NW",
             "wind_speed": "20 to 25 kt",
             "wind_commentary": "diminishing to 10 to 15 kt with gusts up to 20 kt after midnight",
@@ -182,6 +178,22 @@
             "wave_height": "10 to 12 ft",
             "wave_commentary": "subsiding to 7 to 9 ft, occasionally to 13 ft",
             "period": "Mon Night 12/28"
+        },
+        {
+            "raw_text": "NW winds 10 to 15 kt, increasing to 15 to 20 kt in the afternoon. Seas 5 to 6 ft, occasionally to 9 ft. A chance of showers in the afternoon.",
+            "wind_direction": "NW",
+            "wind_speed": "10 to 15 kt",
+            "wind_commentary": "increasing to 15 to 20 kt in the afternoon",
+            "wave_height": "5 to 6 ft",
+            "period": "Tue 12/29"
+        },
+        {
+            "raw_text": "NW winds 20 to 25 kt with gusts up to 30 kt. Seas 6 to 7 ft, occasionally to 10 ft.winds and seas higher in and near tstms.",
+            "wind_direction": "NW",
+            "wind_speed": "20 to 25 kt",
+            "wind_gusts": "30 kt",
+            "wave_height": "6 to 7 ft",
+            "period": "Tue Night 12/29"
         }
     ]
 }
