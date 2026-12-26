@@ -1,36 +1,13 @@
 {
-    "timestamp": "2026-12-26 03:08:17",
+    "timestamp": "2026-12-26 10:26:14",
     "forecasts": [
         {
-            "raw_text": "W winds 10 to 15 kt. Seas 4 to 6 ft, except 3 to 4 ft near shore. Wave detail: SE 6 ft at 10 seconds and NW 3 ft at 6 seconds.",
+            "raw_text": "W winds around 10 kt, becoming SW 5 to 10 kt this  afternoon. Seas 3 to 5 ft. Wave detail: SE 5 ft at 10 seconds and  NW 2 ft at 5 seconds.",
             "wind_direction": "W",
-            "wind_speed": "10 to 15 kt",
-            "wave_height": "4 to 6 ft",
-            "wave_detail_string": "SE 6 ft at 10 seconds and NW 3 ft at 6 seconds",
-            "swell_components": [
-                {
-                    "direction": "SE",
-                    "height": "6 ft",
-                    "period": "10 seconds"
-                },
-                {
-                    "direction": "NW",
-                    "height": "3 ft",
-                    "period": "6 seconds"
-                }
-            ],
-            "primary_swell_direction": "SE",
-            "primary_wave_height": "6 ft",
-            "primary_wave_period": "10 seconds",
-            "period": "Rest Of Tonight 12/26"
-        },
-        {
-            "raw_text": "W winds 5 to 10 kt, becoming SW in the afternoon. Seas 3 to 5 ft. Wave detail: SE 5 ft at 10 seconds and NW 2 ft at 5 seconds.",
-            "wind_direction": "W",
-            "wind_speed": "5 to 10 kt",
-            "wind_commentary": "becoming SW in the afternoon",
+            "wind_speed": "10 kt",
+            "wind_commentary": "becoming SW 5 to 10 kt this  afternoon",
             "wave_height": "3 to 5 ft",
-            "wave_detail_string": "SE 5 ft at 10 seconds and NW 2 ft at 5 seconds",
+            "wave_detail_string": "SE 5 ft at 10 seconds and  NW 2 ft at 5 seconds",
             "swell_components": [
                 {
                     "direction": "SE",
@@ -46,7 +23,7 @@
             "primary_swell_direction": "SE",
             "primary_wave_height": "5 ft",
             "primary_wave_period": "10 seconds",
-            "period": "Sat 12/26"
+            "period": "Today 12/26"
         },
         {
             "raw_text": "SW winds 5 to 10 kt, becoming W after midnight. Seas 2 to 4 ft. Wave detail: SE 4 ft at 10 seconds and NW 1 ft at 4 seconds.",
@@ -70,7 +47,7 @@
             "primary_swell_direction": "SE",
             "primary_wave_height": "4 ft",
             "primary_wave_period": "10 seconds",
-            "period": "Sat Night 12/26"
+            "period": "Tonight 12/26"
         },
         {
             "raw_text": "E winds 5 to 10 kt, increasing to 10 to 15 kt with gusts up to 25 kt in the afternoon. Seas 2 to 4 ft. Wave detail: SE 4 ft at 10 seconds and SE 3 ft at 4 seconds. A chance of showers in the afternoon.",
@@ -134,7 +111,7 @@
             "period": "Sun Night 12/27"
         },
         {
-            "raw_text": "W winds 25 to 30 kt with gusts up to 40 kt. Seas 7 to 10 ft, except 6 to 7 ft near shore. Wave detail: W 8 ft at 6 seconds and SE 8 ft at 10 seconds.",
+            "raw_text": "W winds 25 to 30 kt with gusts up to 40 kt. Seas 7 to 10 ft, except 6 to 7 ft near shore. Wave detail: W 8 ft at 6 seconds and SE 8 ft at 10 seconds. A slight chance of showers in the morning.",
             "wind_direction": "W",
             "wind_speed": "25 to 30 kt",
             "wind_gusts": "40 kt",
@@ -158,12 +135,28 @@
             "period": "Mon 12/28"
         },
         {
-            "raw_text": "W winds 20 to 25 kt with gusts up to 30 kt, becoming NW 15 to 20 kt after midnight. Seas 5 to 8 ft.",
+            "raw_text": "W winds 20 to 25 kt with gusts up to 30 kt, becoming NW 15 to 20 kt after midnight. Seas 5 to 8 ft. Wave detail: NW 7 ft at 7 seconds and E 4 ft at 11 seconds.",
             "wind_direction": "W",
             "wind_speed": "20 to 25 kt",
             "wind_commentary": "becoming NW 15 to 20 kt after midnight",
             "wind_gusts": "30 kt",
             "wave_height": "5 to 8 ft",
+            "wave_detail_string": "NW 7 ft at 7 seconds and E 4 ft at 11 seconds",
+            "swell_components": [
+                {
+                    "direction": "NW",
+                    "height": "7 ft",
+                    "period": "7 seconds"
+                },
+                {
+                    "direction": "E",
+                    "height": "4 ft",
+                    "period": "11 seconds"
+                }
+            ],
+            "primary_swell_direction": "NW",
+            "primary_wave_height": "7 ft",
+            "primary_wave_period": "7 seconds",
             "period": "Mon Night 12/28"
         },
         {
