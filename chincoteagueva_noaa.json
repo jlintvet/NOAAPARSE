@@ -1,24 +1,29 @@
 {
-    "timestamp": "2026-12-27 05:52:19",
+    "timestamp": "2026-12-27 12:13:24",
     "forecasts": [
         {
-            "raw_text": "SW winds 5 kt, becoming S late this morning and early afternoon, then becoming E 10 to 15 kt late. Seas 3 to 4 ft, occasionally to 6 ft. Wave detail: SE 4 ft at 10 seconds.",
-            "wind_direction": "SW",
+            "raw_text": "S winds 5 kt, becoming E 10 to 15 kt late. Seas 3 to 4 ft, occasionally to 6 ft. Wave detail: SE 4 ft at 10 seconds and SW 1 foot at 3 seconds.",
+            "wind_direction": "S",
             "wind_speed": "5 kt",
-            "wind_commentary": "becoming S late this morning and early afternoon",
+            "wind_commentary": "becoming E 10 to 15 kt late",
             "wave_height": "3 to 4 ft",
-            "wave_detail_string": "SE 4 ft at 10 seconds",
+            "wave_detail_string": "SE 4 ft at 10 seconds and SW 1 foot at 3 seconds",
             "swell_components": [
                 {
                     "direction": "SE",
                     "height": "4 ft",
                     "period": "10 seconds"
+                },
+                {
+                    "direction": "SW",
+                    "height": "1 foot",
+                    "period": "3 seconds"
                 }
             ],
             "primary_swell_direction": "SE",
             "primary_wave_height": "4 ft",
             "primary_wave_period": "10 seconds",
-            "period": "Today 12/27"
+            "period": "Rest Of Today 12/27"
         },
         {
             "raw_text": "E winds 15 to 20 kt, increasing to 25 to 30 kt with gusts up to 35 kt. Seas 5 to 6 ft, occasionally to 9 ft, building to 9 to 11 ft, occasionally to 16 ft after midnight. Wave detail: E 6 ft at 9 seconds and E 2 ft at 2 seconds, becoming E 11 ft at 9 seconds. A chance of showers in the evening, then showers with a chance of tstms after midnight.",
